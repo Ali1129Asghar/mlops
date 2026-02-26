@@ -31,3 +31,4 @@ model.fit(X,y, epochs=50)
 # Convert X_marks to numpy array before prediction
 X_marks=np.array([[20]])
 print(model.predict(X_marks))
+print("hello")
